@@ -1,0 +1,16 @@
+{
+  "kind": "youtube#channelListResponse",
+  "items": [
+    {
+      "snippet": {
+        "title": "Sample Tech Channel",
+        "description": "A channel about data science and AI."
+      },
+      "statistics": {
+        "viewCount": "1250430",
+        "subscriberCount": "15200",
+        "videoCount": "84"
+      }
+    }
+  ]
+}
