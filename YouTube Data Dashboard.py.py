@@ -22,7 +22,7 @@ First, we need to install the libraries required to interact with the YouTube AP
 
 """# 2. Create the Streamlit Application File
 We will now write the Python code into a file named app.py. This code handles the API connection, data processing with Pandas, and visualization with Plotly.
-"""
+""
 
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile app.py
@@ -76,9 +76,9 @@ We will now write the Python code into a file named app.py. This code handles th
 #     except Exception as e:
 #         st.error(f"Error fetching data: {e}")
 
-"""# 3. Launch the Dashboard
+""# 3. Launch the Dashboard
 
-"""
+""
 
 # Start the Streamlit app in the background
 import urllib
